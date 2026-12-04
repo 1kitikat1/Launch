@@ -1,5 +1,5 @@
 {
-  "version": "1.7.3",
-  "url": "https://github.com/1kitikat1/Launch/releases/download/v1.7.3/AttackLauncher-1.7.3.zip",
-  "notes": "v1.7.3: native C++ installer (no .NET needed), cleaner UI wording"
+  "version": "1.7.4",
+  "url": "https://github.com/1kitikat1/Launch/releases/download/v1.7.4/AttackLauncher-1.7.4.zip",
+  "notes": "v1.7.4: Attack DLC download/launch requires license + matching HWID; client files are no longer deleted as an \"update\""
 }
