@@ -1,5 +1,5 @@
 {
-  "version": "1.7.5",
-  "url": "https://github.com/1kitikat1/Launch/releases/download/v1.7.5/AttackLauncher-1.7.5.zip",
-  "notes": "v1.7.5: session refresh fix — rotated refresh token saved, client no longer invalidates the launcher session"
+  "version": "1.7.6",
+  "url": "https://github.com/1kitikat1/Launch/releases/download/v1.7.6/AttackLauncher-1.7.6.zip",
+  "notes": "v1.7.6: retry transient account-server failures (3 attempts with backoff) in launcher and client"
 }
